@@ -9,3 +9,7 @@ swiftc -O -D TESTING -swift-version 6 -strict-concurrency=complete -warnings-as-
 "$TASK_ROOT/.build/MiniStatusTests" --render-preview "$TASK_ROOT/qa/overview.png"
 "$TASK_ROOT/.build/MiniStatusTests" --render-preview "$TASK_ROOT/qa/cache.png" --cache
 "$TASK_ROOT/.build/MiniStatusTests" --render-preview "$TASK_ROOT/qa/apps-dark.png" --apps --dark
+"$TASK_ROOT/.build/MiniStatusTests" --render-preview "$TASK_ROOT/qa/apps-grouped.png" --apps --grouped
+"$TASK_ROOT/.build/MiniStatusTests" --render-preview "$TASK_ROOT/qa/apps-cpu.png" --apps --cpu
+"$TASK_ROOT/.build/MiniStatusTests" --render-preview "$TASK_ROOT/qa/apps-force.png" --apps --force --select-preview
+"$TASK_ROOT/.build/MiniStatusTests" --metrics-report > "$TASK_ROOT/qa/metrics-report.txt"
